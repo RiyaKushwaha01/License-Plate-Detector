@@ -584,7 +584,6 @@ if uploaded_file is not None:
 # --------------------------------------------------
 
 st.divider()
-
 st.caption(
     "Note: OCR results may be incorrect for blurry, "
     "angled, or low-resolution plates. "
